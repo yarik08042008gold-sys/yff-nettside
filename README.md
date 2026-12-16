@@ -8,8 +8,8 @@ Jeg går VG2 IT ved Levanger videregående skole. Her har jeg samlet praksislogg
 
 ## Labprosjekter
 
-- [NordTech Homelab](lab/nordtech/README.md) – Jeg satte opp en Windows-server med DHCP og fem testbrukere i Active Directory.
-- [Enterprise Network Lab](lab/nettverkslab/README.md) – Jeg planla et eget nett for gjester.
-- [Microsoft Enterprise Device Management Lab](lab/enhetsstyring/README.md) – Jeg planla hvordan en ny PC kan settes opp med Autopilot og Intune.
+- [NordTech Homelab](lab/nordtech/README.md) – Jeg satte opp et domene med fem testbrukere. Her viser jeg nettverket og hvordan jeg vil teste lesetilgang til en delt mappe.
+- [Enterprise Network Lab](lab/nettverkslab/README.md) – Jeg testet fire valg i en nettverksmodell. Hva skjer når en gjest og en ansatt prøver å nå samme filserver?
+- [Microsoft Enterprise Device Management Lab](lab/enhetsstyring/README.md) – Jeg prøvde alle åtte kombinasjonene i en sjekkliste for en ny elev-PC.
 
-På **Prosjekter** kan du prøve de to siste som modeller i nettleseren.
+På **Prosjekter** kan du prøve de to modellene i nettleseren. Lenker til skjermbilder, testresultater og planer for videre arbeid finner du over.
