@@ -1,23 +1,25 @@
-# IT-portefølje og praksislogg
+# Min YFF- og IT-portefølje
 
-Her samler jeg prosjektene mine og skriver om det jeg har prøvd i yrkesfaglig fordypning (YFF), fra å klargjøre PC-er til å jobbe med VLAN og serverbytte.
+Jeg heter Yaroslav og går VG2 IT ved Levanger videregående skole. Her har jeg samlet praksisloggen fra Mobit Levanger, erfaringer fra Prios og egne IT-prosjekter.
 
-![Forsiden med snarveier til praksisloggen og prosjektene mine](docs/preview.jpg)
+[Last ned nettstedet som ZIP](https://github.com/yarik08042008gold-sys/yff-nettside/archive/refs/heads/main.zip)
 
-## Utforsk nettstedet
+![Forsiden med snarveier til praksis og prosjekter](docs/preview.jpg)
 
-Åpne `index.html` i en nettleser. Nettstedet er laget med HTML, CSS og JavaScript og krever ingen byggesteg.
+## Slik åpner du nettstedet
 
-| Side | Innhold |
+Pakk ut ZIP-filen og åpne `index.html` i nettleseren. Velg **Prosjekter** for å prøve modellene, eller **Praksis** for å lese loggen. Du kan bruke nettstedet uten server eller innlogging.
+
+## Dokumentasjon av labprosjektene
+
+| Prosjekt | Hva jeg har jobbet med |
 | --- | --- |
-| [Praksis](praksis.html) | Logg fra praksis hos Mobit og Prios |
-| [Prosjekter](prosjekter.html) | Python-bot, Active Directory, Vue og MySQL |
-| [Om meg](cv.html) | Ferdigheter, utdanning og erfaring |
+| [NordTech Homelab](lab/nordtech/README.md) | Windows Server 2025, DHCP og fem testbrukere i Active Directory |
+| [Enterprise Network Lab](lab/nettverkslab/README.md) | Plan for et gjestenett og en modell av hvilke tjenester gjester og ansatte kan nå |
+| [Microsoft Enterprise Device Management Lab](lab/enhetsstyring/README.md) | Plan for PC-oppsett og en interaktiv sjekkliste for Autopilot, Entra ID og Intune |
 
-## Navigasjon og tilgjengelighet
+De to modellene kjører lokalt i nettleseren. I dokumentasjonen beskriver jeg hva jeg vil teste videre med utstyr i laben.
 
-- Trykk **Tab** på toppen av siden for å hoppe rett til hovedinnholdet.
-- På små skjermer kan du lukke menyen med **Escape**. Fokus går tilbake til menyknappen.
-- Når redusert bevegelse er aktivert på enheten, vises innholdet uten innlastingsanimasjoner.
+## Kode
 
-Se [stilarket](css/style.css) og [menykoden](js/script.js).
+Jeg har brukt HTML, CSS og JavaScript. [Stilarket](css/style.css) er felles for alle sidene. [Menyen](js/script.js) kan styres med tastaturet, og [modellene](js/lab.js) viser resultatet når du endrer et valg.

@@ -1,0 +1,77 @@
+.project-wide .kicker {
+  color: var(--accent);
+}
+
+.doc-links {
+  gap: 1.3rem;
+  font-size: 0.95rem;
+}
+
+.lab-doc {
+  margin-top: 1.4rem;
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
+}
+
+.lab-doc summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.lab-doc p {
+  margin-top: 0.4rem;
+  color: var(--muted);
+}
+
+.lab-demo {
+  padding: 1.2rem;
+  margin-block: 1.5rem;
+  border-radius: 12px;
+  background: var(--bg);
+  accent-color: var(--accent);
+}
+
+.lab-demo h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.05rem;
+}
+
+.lab-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+}
+
+.lab-demo label {
+  display: block;
+  padding-block: 0.35rem;
+  cursor: pointer;
+}
+
+.lab-demo select {
+  display: block;
+  width: 100%;
+  font: inherit;
+  color: var(--text);
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.55rem;
+  margin-top: 0.3rem;
+}
+
+.lab-demo input {
+  width: 1rem;
+  height: 1rem;
+  margin: 0 0.45rem 0 0;
+  vertical-align: middle;
+}
+
+.lab-demo output {
+  display: block;
+  color: var(--accent);
+  border-top: 1px solid var(--line);
+  margin-top: 0.85rem;
+  padding-top: 0.85rem;
+}
