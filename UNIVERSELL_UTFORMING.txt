@@ -1,0 +1,33 @@
+Universell utforming av YFF-nettstedet mitt
+Yaroslav · VG2 IT · Levanger videregående skole · 16.12.2026
+
+Slik finner jeg fram
+Jeg har brukt den samme menyen på alle fire sidene. På forsiden kan jeg gå
+rett til praksisloggen. Hver oppgave har en egen overskrift, så det er lett
+å finne igjen for eksempel innlegget om VLAN. Jeg har merket språket som
+norsk bokmål i HTML.
+
+Tastatur
+Når jeg trykker på Tab, ser jeg en grønn ramme rundt det jeg har valgt.
+Den første lenken heter «Hopp til hovedinnhold». Den gjør at jeg slipper å
+gå gjennom hele menyen på hver side. I mobilvisning kan jeg åpne menyen
+med Enter, gå mellom lenkene med Tab og lukke menyen med Escape.
+Da flyttes fokuset tilbake til menyknappen.
+
+Tekst, farger og bilder
+Jeg har brukt lys tekst på mørk bakgrunn. Den grå teksten på de mørke
+kortene har en kontrast på omtrent 9,5 til 1. I nettverksmodellen står
+det «Tillatt» eller «Stoppet», så jeg kan forstå resultatet uten å se fargen.
+Bildene fra Mobit har en kort tekst som beskriver motivet. Jeg kan åpne
+hvert bilde i full størrelse.
+
+Dette har jeg testet
+Jeg åpnet index.html i Chromium og sjekket alle fire sidene i flere
+vindusbredder fra 320 til 1360 piksler. Jeg kunne lese teksten uten å rulle
+sidelengs. På en smal skjerm vises bildene to og to, og teksten i loggen
+står under overskriften. Jeg prøvde også menyen og snarveiene med tastatur.
+
+Jeg brukte axe-core til å sjekke sidene ved 390 og 1360 pikslers bredde.
+Verktøyet fant ingen feil i de automatiske testene jeg kjørte. Jeg har
+ikke testet med skjermleser. Neste gang vil jeg høre hvordan en skjermleser
+leser opp resultatet når jeg bytter fra gjest til ansatt i nettverksmodellen.
